@@ -13,6 +13,7 @@
   --marron: #a0240e;
   --maca: #f5ec00;
   --ajo: #3b3c34;
+  --premium: #3b3c34;
 }
 
 
@@ -276,8 +277,6 @@ footer svg {
 
 
 /* Start: Video Responsive */
-/* Start: Video Responsive */
-/* Start: Video Responsive */
 .video-responsive {
   overflow: hidden;
   padding-bottom: 400px;
@@ -391,38 +390,41 @@ footer svg {
   background-color: var(--ajo);
 }
 
-.btn-derecho {
+.formas-entrega {
+  background-color: var(--blanco);
+  color: var(--negro);
+  font-size: 1.7rem;
+  text-decoration: underline;
+}
+
+.bg-premium {
+  background-color: var(--premium);
+}
+
+.bg-siempre {
+  background-color: var(--negro);
+}
+
+.btn-carrito {
   position: absolute;
   bottom: 10px;
   right: 10px;
 }
 
-.btn-derecho-sm {
-  position: absolute;
-  bottom: 6px;
-  right: 4px;
-}
-
-.btn-medio {
+.btn-comprar {
   position: absolute;
   bottom: 10px;
   right: 65px;
 }
 
-.btn-medio-sm {
-  position: absolute;
-  bottom: 6px;
-  right: 44px;
-}
-
-.btn-izquierdo {
+.btn-favoritos {
   position: absolute;
   bottom: 10px;
   right: 165px;
 }
 
-
-.precio-prod5 {
+.precio-producto {
+  font-size: 2rem;
   position: absolute;
   bottom: 50px;
   right: 30px;
@@ -432,49 +434,47 @@ footer svg {
   padding: 0.3rem;
 }
 
-.precio-prod-sm {
-  position: absolute;
-  bottom: 55px;
-  right: 60px;
-  box-shadow: 2px 2px 2px var(--negro);
-
-}
-
-.tituloProducto {
+.titulo-producto-premium {
   text-align: center;
   position: relative;
   bottom: 5%;
   left: 50%;
   transform: translate(-50%, -50%);
+  font-size: 1.5rem;
+  background-color: var(--premium);
+  color: var(--blanco)
 }
 
-.parrafoProd {
+.titulo-producto-siempre {
+  text-align: center;
+  position: relative;
+  bottom: 5%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.5rem;
+  background-color: var(--negro);
+  color: var(--blanco);
+  line-height: 1.3rem;
+}
+
+.info-premium {
   position: absolute;
   top: 2rem;
   left: 0rem;
-  background-color: var(--ajo);
+  background-color: var(--premium);
+  color: var(--blanco);
   padding: 0.3rem;
 }
 
-.parrafoProd1 {
+.info-siempre {
   position: absolute;
-  top: 2.5rem;
+  top: 2rem;
   left: 0rem;
-  background-color: var(--ajo);
+  background-color: var(--negro);
+  color: var(--blanco);
   padding: 0.3rem;
 }
 
-.card-lila {
-  max-width: 520px;
-  max-height: 560px;
-  background-color: #F5ADA9;
-  color: var(--negro);
-}
-
-.card-lila h4,
-.card-lila p {
-  background-color: var(--lila);
-}
 
 h1 {
   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;

@@ -21,9 +21,9 @@
         });
     }
 
-    function productFromLink(link) {
-        const overlay = link.closest(".card-img-overlay");
-        const card = link.closest(".card");
+    function productFromButton(button) {
+        const overlay = button.closest(".card-img-overlay");
+        const card = button.closest(".card");
         const name = overlay.querySelector(".card-title").textContent.trim().replace(/\s+/g, " ");
         const priceText = overlay.querySelector(".precio-prod5").textContent;
         const price = Number(priceText.replace(/[^\d]/g, ""));
@@ -33,17 +33,11 @@
     }
 
     function handleProductActions() {
-        document.querySelectorAll("#productos .card-img-overlay a").forEach((link) => {
-            const isBuyButton = link.getAttribute("href") === "mi_carrito.html";
-            const isCartButton = link.getAttribute("href") === "favoritos" && link.querySelector(".bi-cart2");
+        document.querySelectorAll("#productos button[data-product-action]").forEach((button) => {
+            button.addEventListener("click", () => {
+                const product = productFromButton(button);
 
-            if (!isBuyButton && !isCartButton) return;
-
-            link.addEventListener("click", (event) => {
-                event.preventDefault();
-                const product = productFromLink(link);
-
-                if (isBuyButton) {
+                if (button.dataset.productAction === "buy") {
                     sessionStorage.setItem(directPurchaseKey, JSON.stringify(product));
                     window.location.href = "mi_carrito.html?comprar=directo";
                     return;
@@ -58,7 +52,7 @@
                 }
                 saveCart(cart);
                 updateCartCount();
-                link.setAttribute("aria-label", `${product.name} agregado al carrito`);
+                button.setAttribute("aria-label", `${product.name} agregado al carrito`);
             });
         });
     }
