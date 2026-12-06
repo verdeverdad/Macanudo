@@ -1,45 +1,115 @@
-window.addEventListener('scroll', function()  {
-    let element = document.getElementById('scroll-content');
-    let screenSize = window.innerHeight;
-    
-      if(element.getBoundingClientRect().top < screenSize) {
-        element.classList.add('visible');
-      } else {
-        element.classList.remove('visible');
-      }
-  });
+window.addEventListener('scroll', function () {
+  let element = document.getElementById('scroll-content');
+  let screenSize = window.innerHeight;
 
-  window.addEventListener('scroll', function()  {
-    let elements = document.getElementsByClassName('scroll-content');
-    let screenSize = window.innerHeight;
-    
-      for(var i = 0; i < elements.length; i++) {
-        let element = elements[i];
-  
-        if(element.getBoundingClientRect().top < screenSize) {
-          element.classList.add('visible');
-        } else {
-          element.classList.remove('visible');
-        }
-      }
-  });
-  
+  if (element.getBoundingClientRect().top < screenSize) {
+    element.classList.add('visible');
+  } else {
+    element.classList.remove('visible');
+  }
+});
 
-  var alertPlaceholder = document.getElementById('liveAlertPlaceholder')
-var alertTrigger = document.getElementById('liveAlertBtn')
+window.addEventListener('scroll', function () {
+  let elements = document.getElementsByClassName('scroll-content');
+  let screenSize = window.innerHeight;
 
-function alert(message, type) {
-  var wrapper = document.createElement('div')
-  wrapper.innerHTML = '<div class="alert alert-' + type + ' alert-dismissible" role="alert">' + message + '<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button></div>'
+  for (var i = 0; i < elements.length; i++) {
+    let element = elements[i];
 
-  alertPlaceholder.append(wrapper)
+    if (element.getBoundingClientRect().top < screenSize) {
+      element.classList.add('visible');
+    } else {
+      element.classList.remove('visible');
+    }
+  }
+});
+
+
+
+/*carritoooooo */
+
+function obtenerProducto(tarjeta) {
+  const id = tarjeta.dataset.productId;
+  const nombre = tarjeta.querySelector(".card-title").textContent.trim();
+  const imagen = tarjeta.querySelector("img").getAttribute("src");
+  const precioTexto = tarjeta.querySelector(".precio-producto").textContent;
+
+  const precio = Number(
+    precioTexto.replace("$", "").trim()
+  );
+
+  return {
+    id,
+    nombre,
+    imagen,
+    precio
+  };
 }
 
-if (alertTrigger) {
-  alertTrigger.addEventListener('click', function () {
-    alert('Nice, you triggered this alert message!', 'success')
-  })
+
+
+function obtenerCarrito() {
+  return JSON.parse(localStorage.getItem("carrito")) || [];
+}
+
+function guardarCarrito(carrito) {
+  localStorage.setItem("carrito", JSON.stringify(carrito));
 }
 
 
+function agregarAlCarrito(producto) {
+  const carrito = obtenerCarrito();
+
+  const productoExistente = carrito.find(
+    item => item.id === producto.id
+  );
+
+  if (productoExistente) {
+    productoExistente.cantidad++;
+  } else {
+    carrito.push({
+      ...producto,
+      cantidad: 1
+    });
+  }
+
+  guardarCarrito(carrito);
+}
+
+
+document.addEventListener("click", function (event) {
+  const boton = event.target.closest("[data-product-action]");
+
+  if (!boton) return;
+
+  const tarjeta = boton.closest("[data-product-id]");
+
+  if (!tarjeta) return;
+
+  const producto = obtenerProducto(tarjeta);
+
+  agregarAlCarrito(producto);
+
+  if (boton.dataset.productAction === "buy") {
+    window.location.href = "mi_carrito.html";
+  }
+});
+
+
+
+function actualizarContador(carrito) {
+  const contador = document.querySelector("[data-cart-count]");
+
+  if (!contador) return;
+
+  const cantidadTotal = carrito.reduce(
+    (total, producto) => total + producto.cantidad,
+    0
+  );
+
+  contador.textContent = cantidadTotal;
+}
+guardarCarrito(carrito);
+actualizarContador(carrito);
+actualizarContador(obtenerCarrito());
 

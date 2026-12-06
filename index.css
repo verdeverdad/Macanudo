@@ -474,6 +474,47 @@ footer svg {
   padding: 0.3rem;
 }
 
+.card.producto-carrito {
+  max-width: 850px;
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  align-items: center;
+  min-width: 0;
+}
+
+.producto-titulo {
+  font-weight: bold;
+}
+
+.producto-imagen {
+  display: block;
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+}
+
+.producto-carrito .card-body {
+  min-width: 0;
+}
+
+@media (max-width: 770px) {
+  .card.producto-carrito {
+    grid-template-columns: 100px minmax(0, 1fr);
+  }
+
+  .card-body {
+    padding: 0.3rem !important;
+  }
+
+  .producto-imagen {
+    width: 100px;
+    height: 120px;
+  }
+
+
+}
+
+
 
 h1 {
   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;

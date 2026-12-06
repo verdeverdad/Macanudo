@@ -10,106 +10,640 @@
 
     <link rel="canonical" href="https://getbootstrap.com/docs/4.3/examples/album/">
     <link href="https://fonts.googleapis.com/css?family=Raleway:300,300i,400,400i,700,700i,900,900i" rel="stylesheet">
+    <!-- Bootstrap core CSS -->
 
     <link href="index.css" rel="stylesheet">
 
-    <script src="index.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/animations.css">
     <!--<link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">-->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
         integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
     <link href="node_modules/open-iconic/font/css/open-iconic-bootstrap.min.css" rel="stylesheet">
     <!-- endbuild -->
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-    <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
     <script src="http://code.jquery.com/jquery-1.10.1.min.js"></script>
 
 </head>
 
-<body style="background-color:#1e1e1e; opacity: 90%;">
-
- <!--  NAVBAR --- NAVBAR ---- NAVBAR ----NAVBAR --- NAVBAR ---- NAVBAR----->
-  <!--  NAVBAR --- NAVBAR ---- NAVBAR ----NAVBAR --- NAVBAR ---- NAVBAR----->
-  <!--  NAVBAR --- NAVBAR ---- NAVBAR ----NAVBAR --- NAVBAR ---- NAVBAR----->
-  <!--  NAVBAR --- NAVBAR ---- NAVBAR ----NAVBAR --- NAVBAR ---- NAVBAR----->
-  <nav class="navbar navbar-expand-lg site-header sticky-top  fixed-top" style=" background-color: #1e1e1e;">
-
-
-    <a class="navbar-brand navbar-logo" href="index.html"><img src="img/castaña negro.png" width="60%"></a>
-
-    <button class="navbar-toggler navbar-dark " type="button" data-toggle="collapse"
-      data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-      aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse justify-content-md-center" id="navbarSupportedContent">
-      <ul class="navbar-nav">
-        <li class="nav-item"><a class="nav-link" href="quienes_somos.html">NOSOTROS</a></li>
-        <li class="nav-item"><a class="nav-link" href="productos.html">PRODUCTOS</a></li>
-        <li class="nav-item"><a class="nav-link" href="puntos_venta.html">PUNTOS DE VENTA</a></li>
-        <li class="nav-item"><a class="nav-link" href="club_del_queso.html">CLUB MACANUDO</a></li>
-        <li class="nav-item"><a class="nav-link" href="blog.html">BLOG</a></li>
+<body style="background-color:#1e1e1e">
+    <!--  NAVBAR --- NAVBAR ---- NAVBAR ----NAVBAR --- NAVBAR ---- NAVBAR----->
+    <!--  NAVBAR --- NAVBAR ---- NAVBAR ----NAVBAR --- NAVBAR ---- NAVBAR----->
+    <!--  NAVBAR --- NAVBAR ---- NAVBAR ----NAVBAR --- NAVBAR ---- NAVBAR----->
+    <!--  NAVBAR --- NAVBAR ---- NAVBAR ----NAVBAR --- NAVBAR ---- NAVBAR----->
+    <nav class="navbar navbar-expand-lg site-header sticky-top  fixed-top" style=" background-color: #1e1e1e;">
 
 
-      </ul>
-      <ul class="navbar-nav flex-row flex-wrap ms-md-auto">
-        <li class="nav-item"><a class="nav-link" href="mi_perfil.html" class="ml-5"><svg
-              xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-person-circle"
-              viewBox="0 0 16 16">
-              <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
-              <path fill-rule="evenodd"
-                d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1z" />
-            </svg></a></li>
+        <a class="navbar-brand navbar-logo" href="index.html"><img src="img/castaña negro.png" width="60%"></a>
 
-        <li class="nav-item"><a class="nav-link" href="mi_carrito.html" class="ml-3"><svg
-              xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-cart2"
-              viewBox="0 0 16 16">
-              <path
-                d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5zM3.14 5l1.25 5h8.22l1.25-5H3.14zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0z" />
-            </svg><span class="badge bg-danger rounded-pill">14</span></a></li>
-      </ul>
+        <a class="nav-link" href="mi_carrito.html" class="ml-0"><svg xmlns="http://www.w3.org/2000/svg" width="32"
+                height="32" fill="currentColor" class="bi bi-cart2" viewBox="0 0 16 16">
+                <path
+                    d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5zM3.14 5l1.25 5h8.22l1.25-5H3.14zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0z" />
+            </svg><span class="badge bg-danger rounded-pill" data-cart-count>0</span></a>
+        <button class="navbar-toggler navbar-dark " type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-md-center" id="navbarSupportedContent">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="quienes_somos.html">NOSOTROS</a></li>
+                <li class="nav-item"><a class="nav-link" href="productos.html">PRODUCTOS</a></li>
+                <li class="nav-item"><a class="nav-link" href="puntos_venta.html">PUNTOS DE VENTA</a></li>
+                <li class="nav-item"><a class="nav-link" href="club_del_queso.html">CLUB MACANUDO</a></li>
+                <li class="nav-item"><a class="nav-link" href="blog.html">BLOG</a></li>
+
+            </ul>
+            <ul class="navbar-nav flex-row flex-wrap ms-md-auto">
+                <li class="nav-item"><a class="nav-link" href="mi_perfil.html" class="ml-5"><svg
+                            xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor"
+                            class="bi bi-person-circle" viewBox="0 0 16 16">
+                            <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
+                            <path fill-rule="evenodd"
+                                d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1z" />
+                        </svg></a></li>
+
+                <li class="nav-item"><a class="nav-link" href="mi_carrito.html" class="ml-3"><svg
+                            xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor"
+                            class="bi bi-cart2" viewBox="0 0 16 16">
+                            <path
+                                d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5zM3.14 5l1.25 5h8.22l1.25-5H3.14zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0z" />
+                        </svg><span class="badge bg-danger rounded-pill" data-cart-count>0</span></a></li>
+            </ul>
+
+        </div>
+
+    </nav>
+    <!--  NAVBAR --- NAVBAR ---- NAVBAR ----NAVBAR --- NAVBAR ---- NAVBAR----->
+
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-lg-6 mb-5" id="cart-items">
+                <div class="card mb-5 shadown-gris"
+                    style="background-color: #e1e1e1; max-width: 540px; max-height: 380px ;">
+                    <div class="row g-0">
+                        <div class="col-sm-5 card-img">
+                            <img src="img/producto .png" class='img-fluid shadown rounded-3' alt="..."
+                                style="max-height: 280px">
+                        </div>
+                        <div class="col-sm-7">
+                            <div class="card-body">
+                                <h5 class="card-title">Colorado </h5>
+
+                                <form id="datosEnvio" class="was-validated">
+
+                                    <div class="form row">
+                                        <div class="form group col-sm">
+                                            <label class="form-label" for="cantidad">Cantidad: </label>
+                                            <input type="number" id="cantidad" class="cantidad" width="200px"
+                                                name="cantidad" placeholder="1" rows="6"><span style="font-size: 14px;">
+                                                $ 300 c/u</span>
+                                        </div>
+
+                                        <div class="form group col-sm">
+                                            <label class="form-label" for="precio">Precio: $</label>
+                                            <input type="number" value="3000" readonly id="precio" name="precio"
+                                                width="4em">
+                                        </div>
+                                    </div>
+
+                                </form>
+                                <a class="mt-2 bg-transparent" style="color:var(--rojo)">Eliminar</a>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="card mb-5 shadown-gris"
+                    style="background-color: #e1e1e1; max-width: 540px; max-height: 450px ;">
+                    <div class="row g-0">
+                        <div class="col-4 card-img">
+                            <img src="img/producto .png" class='img-fluid shadown' alt="...">
+                        </div>
+                        <div class="col-8">
+                            <div class="card-body">
+                                <h5 class="card-title">Colorado </h5>
+
+                                <form id="datosEnvio" class="was-validated">
+
+                                    <div class="form row">
+                                        <div class="form group col-sm-6">
+                                            <label class="form-label" for="cantidad">Cantidad: </label>
+                                            <input type="number" id="cantidad" class="cantidad" width="30px"
+                                                name="cantidad" placeholder="1" rows="2">
+                                        </div>
+
+                                        <div class="form group col-sm-6">
+                                            <label class="form-label" for="precio">Precio: $</label>
+                                            <input type="number" value="300" readonly id="precio" name="precio"
+                                                width="3em">
+                                        </div>
+                                    </div>
+                                </form><br>
+
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card-footer text-center">
+                        <button class="btn shadown" style="color:#f04643;">Eliminar</button>
+                        <button class="btn btn-outline shadown " style="color: #4554a4; ">Seguir comprando</button>
+                        <button class="btn shadown" style=" color:#dab926 ;"><svg xmlns="http://www.w3.org/2000/svg"
+                                width="20" height="20" fill="currentColor" class="bi bi-star" viewBox="0 0 16 16">
+                                <path
+                                    d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.565.565 0 0 0-.163-.505L1.71 6.745l4.052-.576a.525.525 0 0 0 .393-.288L8 2.223l1.847 3.658a.525.525 0 0 0 .393.288l4.052.575-2.906 2.77a.565.565 0 0 0-.163.506l.694 3.957-3.686-1.894a.503.503 0 0 0-.461 0z" />
+                            </svg></a></button>
+                    </div>
+                </div>
+                <div class="card mb-5 shadown-gris" style="max-width: 540px; max-height: 450px ;">
+                    <div class="row g-0">
+                        <div class="col-4 card-img">
+                            <img src="img/producto .png" class='img-fluid shadown' alt="...">
+                        </div>
+                        <div class="col-8">
+                            <div class="card-body">
+                                <h5 class="card-title">Colorado </h5>
+
+                                <form id="datosEnvio" class="was-validated">
+
+                                    <div class="form row">
+                                        <div class="form group col-sm-6">
+                                            <label class="form-label" for="cantidad">Cantidad: </label>
+                                            <input type="number" id="cantidad" class="cantidad" width="30px"
+                                                name="cantidad" placeholder="1" rows="2">
+                                        </div>
+
+                                        <div class="form group col-sm-6">
+                                            <label class="form-label" for="precio">Precio: $</label>
+                                            <input type="number" value="300" readonly id="precio" name="precio"
+                                                width="3em">
+                                        </div>
+                                    </div>
+                                </form><br>
+
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card-footer text-center bg-dark">
+                        <button class="btn shadown" style="background-color: #e1e1e1; color:#f04643;">Eliminar</button>
+                        <button class="btn btn-outline shadown "
+                            style="background-color: #e1e1e1; color: #4554a4; ">Seguir
+                            comprando</button>
+                        <button class="btn shadown" style="background-color: #e1e1e1;  color:#dab926 ;"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                                class="bi bi-star" viewBox="0 0 16 16">
+                                <path
+                                    d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.565.565 0 0 0-.163-.505L1.71 6.745l4.052-.576a.525.525 0 0 0 .393-.288L8 2.223l1.847 3.658a.525.525 0 0 0 .393.288l4.052.575-2.906 2.77a.565.565 0 0 0-.163.506l.694 3.957-3.686-1.894a.503.503 0 0 0-.461 0z" />
+                            </svg></a></button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!--envios--envios-->
+            <div class="col-lg-6 mb-5 ">
+
+                <div class="card shadown-gris mx-auto"
+                    style="background-color: #e1e1e1; max-width:460px; max-height: 260px;">
+                    <div class="card-header bg-light">
+                        <strong>Métodos de envío</strong>
+                    </div>
+                    <ul class="list-group list-group-flush" style="background-color: #e1e1e1;">
+                        <li class="
+        list-group-item" style="background-color: #e1e1e1;">
+                            <input class="form" type="radio" id="premium" value="60" name="local">
+                            Maldonado primer y tercer viernes de cada mes. $60
+                        </li>
+                        <li class="list-group-item" style="background-color: #e1e1e1;"><input class="form" type="radio"
+                                id="standard" value="60" name="local">
+                            Montevideo, Ciudad de la Costa y Costa de Oro todos los jueves. $60</li>
+                        <li class="list-group-item" style="background-color: #e1e1e1;"><input class="form" type="radio"
+                                id="express" value="0" name="local">
+                            Retiro en un Punto Macanudo. $ 0</li>
+                    </ul>
+                </div>
+                <!--SUMA Y CONFIRMAR COMPRA     SUMA Y CONFIRMAR COMPRA    SUMA Y CONFIRMAR COMPRA-->
+                <!--SUMA Y CONFIRMAR COMPRA     SUMA Y CONFIRMAR COMPRA    SUMA Y CONFIRMAR COMPRA-->
+                <!--SUMA Y CONFIRMAR COMPRA     SUMA Y CONFIRMAR COMPRA    SUMA Y CONFIRMAR COMPRA-->
+                <div class="card bg-danger text-light shadown mx-auto"
+                    style="max-width:290px; max-height: 400px; margin-top: 30px;">
+                    <div class="card-header">
+                        <h6><strong>SubTotal: $ </strong><span id="totalSub" class="form"
+                                onchange="calculoSubTotal()"></span></h6>
+                    </div>
+                    <div class="card-body">
+                        <p><strong>Envío: $ </strong><span id="envio" class="form">0</span></p>
+                    </div>
+                    <div class="card-footer text-light">
+                        <h5><strong>Total: $ </strong><span id="total" class="form" onchange="calculoTotal()"></span>
+                        </h5><br>
+
+                        <button type="button" class="btn btn-lg shadown bg-light" style="color: #4554a4;"
+                            data-toggle="modal" data-target="#exampleModal6">
+                            <strong>Confirmar
+                                compra </strong></button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PASOS DE LA COMPRA ----PASOS DE LA COMPRA ----PASOS DE LA COMPRA ----PASOS DE LA COMPRA ------>
+            <!-- PASOS DE LA COMPRA ----PASOS DE LA COMPRA ----PASOS DE LA COMPRA ----PASOS DE LA COMPRA ------>
+            <div class="modal fade" id="exampleModal6" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog" role="document">
+                    <div class="modal-content align-items-center">
+                        <div class="modal-header">
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+
+                        </div>
+                        <div class="modal-body">
+
+                            <nav>
+                                <div class="nav nav-tabs " id="nav-tab" role="tablist">
+                                    <a class="nav-link active" id="confirmar-tab" data-bs-toggle="tab"
+                                        data-bs-target="#confirmar" role="tab" aria-controls="confirmar"
+                                        aria-selected="true">Paso 1</a>
+                                    <a class="nav-link" id="entrega-tab" data-bs-toggle="tab" data-bs-target="#entrega"
+                                        role="tab" aria-controls="entrega" aria-selected="false">paso 2</a>
+                                    <a class="nav-link" id="nav-contact-tab" data-bs-toggle="tab"
+                                        data-bs-target="#nav-contact" role="tab" aria-controls="nav-contact"
+                                        aria-selected="false">Paso 3</a>
+                                </div>
+                            </nav>
+
+                            <div class="tab-content" id="nav-tabContent">
+                                <!--paso 1-->
+                                <div class="tab-pane fade show active" id="confirmar" role="tabpanel"
+                                    aria-labelledby="confirmar-tab">
+
+                                    <div class="card p-0 mb-5">
+                                        <div class="card-header">
+                                            <h4 class="text-center">Resumen de la compra</h4>
+                                        </div>
+                                        <div class="card-body">
+                                            <div class="row">
+                                                <div class="col-sm">
+                                                    <table class="table table-sm btn-gris">
+                                                        <tr>
+                                                            <th>Producto</th>
+                                                            <th>Precio</th>
+                                                            <th>Cantidad</th>
+                                                            <th>Total</th>
+                                                        </tr>
+                                                        </thead>
+                                                        <tbody>
+                                                            <tr id="resumen-producto-1" class="producto">
+                                                                <td>CAMON-BERT</td>
+                                                                <td>380 $</td>
+                                                                <td><span id="resumen-cantidad-1">2</span></td>
+                                                                <td><span id="resumen-precio_multiplicado-1">380</span>
+                                                                    $</td>
+                                                            </tr>
+                                                            <tr id="resumen-producto-2" class="producto"
+                                                                style="display: none;">
+                                                                <td>COLORADO</td>
+                                                                <td>450 $</td>
+                                                                <td><span id="resumen-cantidad-2"></span></td>
+                                                                <td><span id="resumen-precio_multiplicado-2"></span> $
+                                                                </td>
+                                                            </tr>
+                                                            <tr id="resumen-producto-3" class="producto"
+                                                                style="display: none;">
+                                                                <td>Hierbas</td>
+                                                                <td>380 $</td>
+                                                                <td><span id="resumen-cantidad-3"></span></td>
+                                                                <td><span id="resumen-precio_multiplicado-3"></span> $
+                                                                </td>
+                                                            </tr>
+                                                            <tr id="resumen-producto-4" class="producto">
+                                                                <td>Chiflado</td>
+                                                                <td>405 $</td>
+                                                                <td><span id="resumen-cantidad-4">2</span></td>
+                                                                <td><span id="resumen-precio_multiplicado-4">405</span>
+                                                                    $</td>
+                                                            </tr>
+                                                            <tr id="resumen-producto-5" class="producto"
+                                                                style="display: none;">
+                                                                <td>Untable</td>
+                                                                <td>330 $</td>
+                                                                <td><span id="resumen-cantidad-5"></span></td>
+                                                                <td><span id="resumen-precio_multiplicado-5"></span> $
+                                                                </td>
+                                                            </tr>
+                                                            <tr id="resumen-producto-6" class="producto"
+                                                                style="display: none;">
+                                                                <td>EL-ROQUE</td>
+                                                                <td>380 $</td>
+                                                                <td><span id="resumen-cantidad-6"></span></td>
+                                                                <td><span id="resumen-precio_multiplicado-6"></span> $
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm card bg-danger text-light shadown mx-auto"
+                                                style="max-width:290px; max-height: 400px; margin-top: 30px;">
+                                                <div class="card-header">
+                                                    <h6><strong>SubTotal: $ </strong><span id="totalSub" class="form"
+                                                            onchange="calculoSubTotal()"></span></h6>
+                                                </div>
+                                                <div class="card-body">
+                                                    <p><strong>Envío: $ </strong><span id="envio" class="form">0</span>
+                                                    </p>
+                                                </div>
+                                                <h5><strong>Total: $ </strong><span id="total" class="form"
+                                                        onchange="calculoTotal()"></span>
+                                                </h5><br>
+                                                <a href="" class="" data-toggle="modal"
+                                                    data-target="#exampleModal6">Confirmar</a>
+
+                                                <div class="text-light text-center">
+                                                    <button type="submit"
+                                                        class="btn btn-lg shadown bg-light text-center"
+                                                        style="color: #4554a4;" id="">
+                                                        <strong>Confirmar
+                                                            compra </strong></button>
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card-footer">
+                                        <button type="submit" class="btn btn-lg shadown bg-light text-center"
+                                            style="color: #4554a4;" id="">
+                                            <strong>Confirmar
+                                                compra </strong></button>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!--paso 2-->
+                            <div class="tab-pane fade" id="entrega" role="tabpanel" aria-labelledby="entrega-tab">
+                                <h5 class="text-center">Confirmar compra</h5> <br>
+
+                                <form id="form_crear_pedido" action="https://macanudonoqueso.com/pagos" method="POST">
+                                    <input type="hidden" name="_token" value="y2RvG63WTzskisjey4JXl5A0E1vvF4REqonjUlsM">
+                                    <input type="hidden" name="_method" value="POST">
+                                    <div class="cardd" id="panel_completar_datos_del_pedido">
+                                        <div class="card-header">
+                                            <h4 class="text-center">Datos de envío</h4>
+                                        </div>
+
+                                        <div class="card-body">
+
+                                            <div class="row">
+                                                <div class="col-lg-6 ">
+
+                                                    <!--input para el nombre-->
+                                                    <div class="form-group mb-3">
+                                                        <label for="nombre">Nombre</label>
+                                                        <input required="" type="text" class="form-control" id="nombre"
+                                                            name="nombre" placeholder="..." value="">
+                                                    </div>
+
+                                                    <!--input para el email-->
+                                                    <div class="form-group mb-3">
+                                                        <label for="email">Email</label>
+                                                        <input required="" type="text" class="form-control" id="email"
+                                                            name="email" placeholder="..." value="">
+                                                    </div>
+
+                                                    <!--input para el documento_de_identidad-->
+                                                    <div class="form-group mb-3">
+                                                        <label for="documento_de_identidad">Documento de
+                                                            identidad</label>
+                                                        <input style="width: 100%;" type="number" class="form-control"
+                                                            id="documento_de_identidad" name="documento_de_identidad"
+                                                            placeholder="..." value="" min="0">
+                                                    </div>
+
+                                                    <!--input para el telefono-->
+                                                    <div class="form-group mb-3">
+                                                        <label for="telefono">Teléfono</label>
+                                                        <input style="width: 100%;" type="number" class="form-control"
+                                                            id="telefono" name="telefono" placeholder="..." value=""
+                                                            min="0">
+                                                    </div>
+
+                                                </div>
+
+                                                <div class="col-lg-6">
+
+                                                    <!--input para la direccion-->
+                                                    <div class="form-group mb-3">
+                                                        <label for="direccion">Dirección</label>
+                                                        <textarea required="" class="form-control" id="direccion"
+                                                            name="direccion" rows="3"></textarea>
+                                                    </div>
+
+                                                    <!--input para la localidad-->
+                                                    <div class="form-group mb-3">
+                                                        <label for="localidad">Localidad o barrio</label>
+                                                        <input type="text" class="form-control" id="localidad"
+                                                            name="localidad" placeholder="..." value="">
+                                                    </div>
+
+                                                    <!--input para checkbox Recibir novedades -->
+                                                    <div class="form-check my-4">
+                                                        <input type="checkbox" class="form-check-input"
+                                                            id="recibir_novedades" name="recibir_novedades" value="1">
+                                                        <label class="form-check-label" for="recibir_novedades">Recibir
+                                                            novedades</label>
+                                                    </div>
+
+                                                </div>
+
+                                                <!--input para la departamento-->
+                                                <!--<input type="hidden" id="departamento" name="departamento" value="">-->
+                                                <!--input para la Pais-->
+                                                <!--<input type="hidden" id="pais" name="pais" value="">-->
+                                                <!--input para el status-->
+                                                <!--<input type="hidden" id="status" name="status" value="pedido">-->
+                                                <!--input para el tipo-->
+                                                <input type="hidden" id="tipo" name="tipo" value="pedido normal">
+                                                <!--input para la Costo de envio id-->
+                                                <input type="hidden" id="costo_de_envio_id" name="costo_de_envio_id"
+                                                    value="">
+                                                <!--input para la Cupon id-->
+                                                <input type="hidden" id="nombre_del_cupon" name="nombre_del_cupon"
+                                                    value="">
+                                                <!--input para la medio de pago-->
+                                                <input type="hidden" id="medio_de_pago" name="medio_de_pago" value="">
+                                                <!--input para el monto-->
+                                                <input type="hidden" id="monto" name="monto" value="785">
+                                                <!--input para el tipo_de_cliente-->
+                                                <input type="hidden" id="tipo_de_cliente" name="tipo_de_cliente"
+                                                    value="cliente del ecommerce">
+                                                <!--input para el numero_de_factura-->
+                                                <input type="hidden" id="numero_de_factura" name="numero_de_factura"
+                                                    value="555">
+                                                <!--input para el productos-->
+                                                <input type="hidden" id="productos" name="productos[]" value="4,1">
+                                                <!--input para el cantidades-->
+                                                <input type="hidden" id="cantidades" name="cantidades[]" value="1,1">
+                                                <!--input para el numero_de_factura-->
+                                                <input type="hidden" id="numero_de_factura" name="numero_de_factura"
+                                                    value="001">
+
+                                            </div>
+
+                                            <div class="d-flex justify-content-center">
+                                                <button type="submit"
+                                                    class="btn btn-outline-success btn-block btn-lg w-50">Selecciona el
+                                                    medio de pago</button>
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+
+                                </form>
+                            </div>
+
+                            <!--paso 3-->
+                            <div class="tab-pane fade" id="pago" role="tabpanel" aria-labelledby="nav-contact-tab">
+                                <div class="row" id="panel_seleccionar_metodo_de_pago">
+
+                                    <!-- Botones de pago -->
+                                    <div class="col-lg-6 mb-5">
+
+                                        <div class="card">
+                                            <div class="card-header">
+                                                <h4 class="text-center text-dark">Selecciona el metodo de pago</h4>
+                                            </div>
+
+                                            <div class="card-body">
+
+                                                <div class="m-3">
+
+                                                    <div class="cho-container btn-block"><button type="submit"
+                                                            class="mercadopago-button" formmethod="post">Pagar
+                                                            online</button></div>
+
+
+                                                </div>
+
+                                                <div class="m-3">
+                                                    <form action="https://macanudonoqueso.com/pagos/22" method="POST"
+                                                        class="form_pagar_al_recibir">
+                                                        <input type="hidden" name="_token"
+                                                            value="qJOiTlWXqGsbrACbJlRDvUAqtI579B5TQo72aKNP">
+                                                        <input type="hidden" name="_method" value="PUT"> <button
+                                                            type="submit" class="btn1 btn-gris azul btn-block"
+                                                            id="btn_pagar_al_recibir"
+                                                            onclick="btn_pagar_al_recibir();">Pagar al recibir</button>
+                                                    </form>
+                                                </div>
+
+                                                <div class="m-3">
+
+                                                    <input type="hidden" id="pagar_al_recibir" name="medio_de_pago"
+                                                        value="pagar al recibir">
+                                                    <button class="btn1 btn-rojo gris btn-block"
+                                                        id="btn_cancelar_compra"
+                                                        onclick="btn_cancelar_compra();">Cancelar</button>
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Resumen de la compra -->
+                                    <div class="col-lg-6">
+                                        <div class="cardd p-0 mb-5">
+                                            <div class="card-headerr">
+                                                <h4 class="text-center">Resumen de la compra</h4>
+                                            </div>
+                                            <div class="card-bodyy">
+                                                <div class="row">
+                                                    <div class="col-sm-8">
+                                                        <table class="table table-sm table-dark">
+                                                            <thead>
+                                                                <tr>
+                                                                    <th>Producto</th>
+                                                                    <th>Precio unitario</th>
+                                                                    <th>Cantidad</th>
+                                                                    <th>Total</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody>
+                                                                <tr id="resumen-producto-5" class="producto ">
+                                                                    <td>Untable</td>
+                                                                    <td>330 $</td>
+                                                                    <td>7</td>
+                                                                    <td>2310 $</td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                    </div>
+                                                    <div class="col-md-4">
+                                                        <div class="float-right pl-2">
+                                                            <p>SubTotal: $ UYU</p>
+                                                            <p>Envío: 0 $ UYU</p>
+                                                            <p>Descuento: 0 %</p>
+                                                            <p class="h5">Total: 2310 $ UYU</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- FIN del Resumen de la compra -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
 
     </div>
-  </nav>
-  <!--  NAVBAR --- NAVBAR ---- NAVBAR ----NAVBAR --- NAVBAR ---- NAVBAR----->
 
-
-
-
-
-    <!--  FOOTER --- FOOTER ---- FOOTER ----FOOTER --- FOOTER ---- FOOTER----->
-    <!--  FOOTER --- FOOTER ---- FOOTER ----FOOTER --- FOOTER ---- FOOTER----->
     <!--  FOOTER --- FOOTER ---- FOOTER ----FOOTER --- FOOTER ---- FOOTER----->
     <!--  FOOTER --- FOOTER ---- FOOTER ----FOOTER --- FOOTER ---- FOOTER----->
     <div class="container">
         <footer class="mt-5">
-            <div class="row">
-                <div class="col-sm-4 d-flex flex-column align-items-center">
+            <div class="row mb-5">
+                <div class="col-sm-4 col-md-4 d-flex flex-column align-items-center">
                     <h5 class="text-center">Web Macanudo</h5>
-                    <p><a class="nav-link" href="quienes_somos.html">Nosotros</a></p>
-                    <p><a class="nav-link" href="productos.html">Productos</a></p>
-                    <p><a class="nav-link" href="puntos_venta.html">Puntos de venta</a></p>
-                    <p><a class="nav-link" href="club_del_queso.html">Club Macanudo</a></p>
-                    <p><a class="nav-link" href="blog.html">Blog</a></p>
-                    <p><a class="nav-link" href="mi_carrito.html">Mi carrito</a></p>
-                    <p><a class="nav-link" href="mi_perfil.html">Mi perfil</a></p>
+                    <p><a class="nav-link text-center" href="quienes_somos.html">Nosotros</a></p>
+                    <p><a class="nav-link text-center" href="productos.html">Productos</a></p>
+                    <p><a class="nav-link text-center" href="puntos_venta.html">Puntos de venta</a></p>
+                    <p><a class="nav-link text-center" href="club_del_queso.html">Club Macanudo</a></p>
+                    <p><a class="nav-link text-center" href="blog.html">Blog</a></p>
+                    <p><a class="nav-link text-center" href="mi_carrito.html">Mi carrito</a></p>
+                    <p><a class="nav-link text-center" href="mi_perfil.html">Mi perfil</a></p>
 
                 </div>
 
-                <div class="col-sm-4 d-flex flex-column align-items-center">
+                <div class="col-sm-4 col-md-4 d-flex flex-column align-items-center">
                     <h5 class="text-center mr-4">Institucional</h5>
-                    <p><a class="nav-link" href="preguntas_frecuentes.html">Preguntas frecuentes</a> </p>
-                    <p><a class="nav-link" href="terminos_condiciones.html">Terminos y condiciones</a> </p>
-                    <p><a class="nav-link" href="politicas_privacidad.html">Politicas de privacidad</a> </p>
-                    <p><a class="nav-link" href="">Políticas de envío</a></p>
-                    <p><a class="nav-link" href="vender_macanudo.html">Vender Macanudo</a></p>
+                    <p><a class="nav-link text-center" href="preguntas_frecuentes.html">Preguntas frecuentes</a> </p>
+                    <p><a class="nav-link text-center" href="terminos_condiciones.html">Terminos y condiciones</a> </p>
+                    <p><a class="nav-link text-center" href="politicas_privacidad.html">Politicas de privacidad</a> </p>
+                    <p><a class="nav-link text-center" href="" data-toggle="modal"
+                            data-target="#politicas_envio">Políticas de
+                            envío</a></p>
+                    <p><a class="nav-link text-center" href="vender_macanudo.html">Vender Macanudo</a></p>
 
                 </div>
 
-                <div class="col-sm-4 d-flex flex-column align-items-center">
+                <div class="col-sm-4 col-md-4 d-flex flex-column align-items-center">
 
                     <h5 class="text-center">Contacto</h5>
 
@@ -152,10 +686,10 @@
 
 
             </div>
-            
         </footer>
     </div>
 
+    <script src="productos.js"></script>
 </body>
 
 </html>

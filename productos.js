@@ -302,7 +302,7 @@
                 row.style.backgroundColor = "#e1e1e1";
                 row.innerHTML = `
                     <div class="row g-0 align-items-center">
-                        <div class="col-4"><img src="${item.image}" class="img-fluid" alt="${item.name}"></div>
+                        <div class="card-image col-4 "><img src="${item.image}" class="img-fluid shadown" alt="${item.name}"></div>
                         <div class="col-8"><div class="card-body">
                             <h5 class="card-title">${item.name}</h5>
                             <p>Precio: $${item.price}</p>

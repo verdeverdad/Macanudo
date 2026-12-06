@@ -18,7 +18,8 @@
   <!--<link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">-->
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
     integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-  <script src="productos.js"></script>
+  <script src="carrito.js"></script>
+  <script src="index.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
@@ -56,14 +57,14 @@
               <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
               <path fill-rule="evenodd"
                 d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1z" />
-            </svg><span class="visually-hidden">Mi perfil</span></a></li>
+            </svg><span class="sr-only">Mi perfil</span></a></li>
 
         <li class="nav-item"><a class="nav-link" href="mi_carrito.html" class="ml-3"><svg
               xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-cart2"
               viewBox="0 0 16 16" aria-hidden="true">
               <path
                 d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5zM3.14 5l1.25 5h8.22l1.25-5H3.14zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0z" />
-            </svg><span class="badge bg-danger rounded-pill" data-cart-count>0</span><span class="visually-hidden">Mi
+            </svg><span class="badge bg-danger rounded-pill" data-cart-count>0</span><span class="sr-only">Mi
               carrito</span></a></li>
       </ul>
 
@@ -88,7 +89,7 @@
       <!--EL-ROQUE-->
       <div class="col-md-6 mb-5">
 
-        <div class="card border border-5 border-light" style="max-width: 520px;">
+        <div class="card border border-5 border-light" data-product-id="el-roque" style="max-width: 520px;">
           <img src="img/roque.png" class="card-img" alt="imagen ilustrativa de queso vegano EL ROQUE" width="60%">
           <div class="card-img-overlay">
             <h2 class="card-title titulo-producto-premium shadown">EL-ROQUE</h2>
@@ -124,7 +125,7 @@
       <!--Chiflado tipo parmesano-->
       <div class="col-md-6 mb-5">
 
-        <div class="card border border-5 border-light" style="max-width: 520px;">
+        <div class="card border border-5 border-light" data-product-id="chiflado" style="max-width: 520px;">
           <img src="img/PARMESANO.png" class="card-img" alt="imagen ilustrativa de queso rayado parmesano vegano"
             width="60%">
           <div class="card-img-overlay">
@@ -164,7 +165,7 @@
       <!--CAMON-BERT con tomate seco-->
       <div class="col-md-6 mb-5">
 
-        <div class="card shadow border border-5 border-light" style="max-width: 520px;">
+        <div class="card shadow border border-5 border-light" data-product-id="tomate" style="max-width: 520px;">
           <img src="img/TOMATE_SECO.png" class="card-img" alt="imagen ilustrativa de queso camon-bert con tomates secos"
             width="60%">
           <div class="card-img-overlay">
@@ -200,7 +201,7 @@
       <!--MACARELLA-->
       <div class="col-md-6 mb-5">
 
-        <div class="card border border-5 border-light" style="max-width: 520px;">
+        <div class="card border border-5 border-light" data-product-id="macarella" style="max-width: 520px;">
           <img src="img/MACARELLA.png" class="card-img" alt="imagen de una piza con queso macarella" width="60%">
           <div class="card-img-overlay">
             <h2 class="card-title titulo-producto-premium shadown">MACARELLA</h2>
@@ -234,10 +235,10 @@
 
     <div class="row">
 
-      <!--CAMEMBERT-->
+      <!--CAMON BERT-->
       <div class="col-md-6 mb-5">
 
-        <div class="card border border-5 border-light" style="max-width: 520px;">
+        <div class="card border border-5 border-light" data-product-id="camonbert" style="max-width: 520px;">
           <img src="img/camon_bert.png" class="card-img" alt="imagen ilustrativa de queso camon bert" width="60%">
           <div class="card-img-overlay">
             <h2 class="card-title titulo-producto-premium shadown">CAMON BERT</h2>
@@ -272,7 +273,7 @@
       <!--ORÉGANO-->
       <div class="col-md-6 mb-5">
 
-        <div class="card border border-5 border-light" style="max-width: 520px;">
+        <div class="card border border-5 border-light" data-product-id="oregano" style="max-width: 520px;">
           <img src="img/oregano.png" class="card-img" alt="imaen ilustrativa de queso sabor oregano" width="60%">
           <div class="card-img-overlay">
             <h2 class="card-title titulo-producto-siempre shadown">ORÉGANO</h2>
@@ -310,7 +311,7 @@
       <!--Sésamo y ajo negro-->
       <div class="col-md-6 mb-5">
 
-        <div class="card border border-5 border-light" style="max-width: 520px;">
+        <div class="card border border-5 border-light" data-product-id="sesamo" style="max-width: 520px;">
           <img src="img/sesamo_ajo.png" class="card-img" alt="imagen ilustrativa de uqeso de sesamo y ajo" width="60%">
           <div class="card-img-overlay">
             <h2 class="card-title titulo-producto-siempre shadown">SÉSAMO Y AJO NEGRO</h2>
@@ -346,7 +347,7 @@
       <!--QUARK UNTABLE-->
       <div class="col-md-6 mb-5">
 
-        <div class="card border border-5 border-light" style="max-width: 520px;">
+        <div class="card border border-5 border-light" data-product-id="untable" style="max-width: 520px;">
           <img src="img/untable.png" class="card-img" alt="..." width="60%">
           <div class="card-img-overlay">
             <h2 class="card-title titulo-producto-siempre shadown">QUARK UNTABLE</h2>
@@ -391,15 +392,15 @@
   <!--METODO DE PAGOS METODO DE PAGOS METODO DE PAGOS METODO DE PAGOS-->
   <div class="container-fluid">
     <div class="row text-center align-items-center">
-      <div class="col-4 mt-3 text-light">
-        <img src="img/mercadopago-icon.png" alt="Mercado Pago" class="img-fluid" style="max-width: 60%;">
+      <div class="col-sm-4 mt-3 text-light">
+        <img src="img/mercadopago-icon.png" alt="Mercado Pago" class="img-fluid" style="max-width: 70%;">
       </div>
 
-      <div class="col-4 mt-3 text-light">
+      <div class="col-sm-4 mt-3 text-light">
         <img src="img/tranferencia.png" alt="Transferencia" class="img-fluid" style="max-width: 60%;">
       </div>
 
-      <div class="col-4 mt-3 text-light">
+      <div class="col-sm-4 mt-3 text-light">
         <img src="img/efectivo.png" alt="Efectivo" class="img-fluid" style="max-width: 60%;">
       </div>
     </div>
