@@ -25,7 +25,7 @@
         const overlay = button.closest(".card-img-overlay");
         const card = button.closest(".card");
         const name = overlay.querySelector(".card-title").textContent.trim().replace(/\s+/g, " ");
-        const priceText = overlay.querySelector(".precio-prod5").textContent;
+        const priceText = overlay.querySelector(".precio-producto").textContent;
         const price = Number(priceText.replace(/[^\d]/g, ""));
         const image = card.querySelector(".card-img").getAttribute("src");
 
