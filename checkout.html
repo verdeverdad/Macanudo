@@ -1,0 +1,230 @@
+```html
+<!DOCTYPE html>
+<html lang="es" class="h-100">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Finalizá tu compra en Alimentos Macanudo">
+    <title>Macanudo - Finalizar compra</title>
+
+    <link href="https://fonts.googleapis.com/css?family=Raleway:300,300i,400,400i,700,700i,900,900i" rel="stylesheet">
+    <link href="index.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+</head>
+
+<body style="background-color: #1e1e1e">
+
+    <nav class="navbar site-header sticky-top" style="background-color: #1e1e1e;">
+        <a class="navbar-brand navbar-logo" href="index.html">
+            <img src="img/castaña negro.png" width="60%" alt="Logo de Alimentos Macanudo">
+        </a>
+
+        <a href="mi_carrito.html" class="btn btn-outline-light">
+            Volver al carrito
+        </a>
+    </nav>
+
+    <main class="container py-5">
+
+        <header class="text-center mb-5">
+            <h1 class="gris">FINALIZAR COMPRA</h1>
+            <hr>
+        </header>
+
+        <form id="form-checkout" novalidate>
+
+            <div class="row">
+
+                <!-- DATOS DEL COMPRADOR -->
+                <section class="col-md-7 mb-4">
+
+                    <div class="card mb-4">
+                        <div class="card-header bg-premium blanco">
+                            <strong>Datos del comprador</strong>
+                        </div>
+
+                        <div class="card-body">
+
+                            <div class="form-group">
+                                <label for="nombre">Nombre y apellido</label>
+                                <input type="text" class="form-control" id="nombre" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Correo electrónico</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="telefono">Teléfono</label>
+                                <input type="tel" class="form-control" id="telefono" required>
+                            </div>
+
+                            <div id="datos-direccion">
+
+                                <hr>
+
+                                <h6>Dirección de entrega</h6>
+
+                                <div class="form-group">
+                                    <label for="localidad">Localidad</label>
+                                    <input type="text" class="form-control" id="localidad">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="direccion">Calle y número</label>
+                                    <input type="text" class="form-control" id="direccion">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="referencia">Información adicional (opcional)</label>
+                                    <textarea class="form-control" id="referencia" rows="2"></textarea>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- MÉTODO DE PAGO -->
+                    <div class="card mb-4">
+                        <div class="card-header bg-premium blanco">
+                            <strong>Método de pago</strong>
+                        </div>
+
+                        <div class="card-body">
+
+                            <div class="custom-control custom-radio mb-3">
+                                <input type="radio" id="pago-tarjeta" name="metodo-pago" class="custom-control-input"
+                                    value="tarjeta" required>
+
+                                <label class="custom-control-label" for="pago-tarjeta">
+                                    Tarjeta de crédito o débito
+                                    <span aria-hidden="true">💳</span>
+                                </label>
+                            </div>
+
+                            <div id="datos-tarjeta" hidden>
+
+                                <div class="form-group">
+                                    <label for="titular">Nombre del titular</label>
+                                    <input type="text" class="form-control" id="titular" autocomplete="cc-name">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="numero-tarjeta">Número de tarjeta</label>
+                                    <input type="text" class="form-control" id="numero-tarjeta" inputmode="numeric"
+                                        autocomplete="cc-number" placeholder="0000 0000 0000 0000">
+                                    <small id="tipo-tarjeta" class="form-text text-muted">
+                                        Visa / Mastercard
+                                    </small>
+                                </div>
+
+                                <div class="form-row">
+
+                                    <div class="form-group col-6">
+                                        <label for="vencimiento">Vencimiento</label>
+                                        <input type="text" class="form-control" id="vencimiento" autocomplete="cc-exp"
+                                            placeholder="MM/AA">
+                                    </div>
+
+                                    <div class="form-group col-6">
+                                        <label for="cvv">Código de seguridad</label>
+                                        <input type="password" class="form-control" id="cvv" inputmode="numeric"
+                                            autocomplete="cc-csc" placeholder="CVV">
+                                    </div>
+
+                                </div>
+
+                                <small class="text-muted">
+                                    Simulación de pago. No se realizará ningún cargo.
+                                    No ingreses datos de una tarjeta real.
+                                </small>
+
+                            </div>
+
+                            <hr>
+
+                            <div class="custom-control custom-radio">
+                                <input type="radio" id="pago-entrega" name="metodo-pago" class="custom-control-input"
+                                    value="al-recibir" required>
+
+                                <label class="custom-control-label" for="pago-entrega">
+                                    Pagar al recibir el pedido o al retirar.
+                                </label>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </section>
+
+                <!-- RESUMEN -->
+                <aside class="col-md-5 mb-4">
+
+                    <div class="card text-light mb-4" style="background-color: var(--premium);">
+
+                        <div class="card-header">
+                            <strong>Resumen de compra</strong>
+                        </div>
+
+                        <div class="card-body">
+
+                            <div id="checkout-productos"></div>
+
+                            <hr class="bg-light">
+
+                            <p>Subtotal: <span id="checkout-subtotal"></span></p>
+                            <p>Envío: <span id="checkout-envio"></span></p>
+
+                            <hr class="bg-light">
+
+                            <h5>
+                                Total: <strong id="checkout-total"></strong>
+                            </h5>
+
+                            <div id="checkout-entrega" class="mt-4"></div>
+
+                            <button type="submit" class="btn btn-light btn-block mt-4">
+                                Confirmar pedido
+                            </button>
+
+                        </div>
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </form>
+
+
+        <!-- ESTADO DE PROCESAMIENTO -->
+        <section id="estado-procesamiento" class="text-center text-light py-5" hidden>
+
+            <div id="spinner-pago">
+                <div class="spinner-border text-light mb-4" role="status" aria-label="Procesando pago">
+                </div>
+
+                <h2>Realizando pago...</h2>
+
+                <p>Estamos procesando tu operación.</p>
+                <p>Por favor, no cierres esta ventana.</p>
+            </div>
+
+        </section>
+
+        <!-- CONFIRMACIÓN FINAL -->
+        <section id="confirmacion-pedido" class="text-light py-5" hidden>
+        </section>
+
+    </main>
+
+    <script src="index.js"></script>
+    <script src="checkout.js"></script>
+
+</body>
+
+</html>
+```

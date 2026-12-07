@@ -51,18 +51,20 @@
       </ul>
 
       <ul class="navbar-nav flex-row flex-wrap ms-md-auto">
-        <li class="nav-item">
-          <a class="nav-link" href="mi_perfil.html">
-            <span class="sr-only">Mi perfil</span>
-          </a>
-        </li>
+        <li class="nav-item"><a class="nav-link" href="mi_perfil.html" class="ml-5"><svg
+              xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-person-circle"
+              viewBox="0 0 16 16">
+              <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
+              <path fill-rule="evenodd"
+                d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1z" />
+            </svg></a></li>
 
         <li class="nav-item">
           <a class="nav-link" href="blog.html" aria-label="Mi carrito">
             <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 16 16"
-              aria-hidden="true">
+              class="bi bi-cart2" aria-hidden="true">
               <path
-                d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5z" />
+                d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5zM3.14 5l1.25 5h8.22l1.25-5H3.14zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0z" />
             </svg>
             <span class="badge bg-danger rounded-pill" data-cart-count>${producto.cantidad}</span>
             <span class="sr-only">Mi carrito</span>
@@ -146,7 +148,8 @@
           <div class="card-body">
 
             <div class="form-check mb-3 blanco">
-              <input class="form-check-input" type="radio" id="envio-maldonado" value="60" name="metodo-envio">
+              <input class="form-check-input" type="radio" id="envio-maldonado" data-metodo="maldonado" value="60"
+                name="metodo-envio">
 
               <label class="form-check-label blanco" for="envio-maldonado">
                 Maldonado: primer y tercer viernes de cada mes.
@@ -155,7 +158,8 @@
             </div>
 
             <div class="form-check mb-3">
-              <input class="form-check-input " type="radio" id="envio-costa" value="60" name="metodo-envio">
+              <input class="form-check-input " type="radio" id="envio-costa" data-metodo="montevideo" value="60"
+                name="metodo-envio">
 
               <label class="form-check-label blanco" for="envio-costa">
                 Montevideo, Ciudad de la Costa y Costa de Oro:
@@ -164,7 +168,8 @@
             </div>
 
             <div class="form-check">
-              <input class="form-check-input" type="radio" id="envio-retiro" value="0" name="metodo-envio">
+              <input class="form-check-input" type="radio" id="envio-retiro" data-metodo="retiro" value="0"
+                name="metodo-envio">
 
               <label class="form-check-label blanco" for="envio-retiro">
                 Retiro en un Punto Macanudo. Gratis.

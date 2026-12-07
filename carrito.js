@@ -141,11 +141,15 @@ document.querySelector("#btn-confirmar").addEventListener("click", function () {
     );
 
     if (!metodoSeleccionado) {
-        alert("Seleccioná tu método de envío para continuar.");
+        alert("Seleccioná tu método de entrega para continuar.");
         return;
     }
 
-    alert("¡Gracias por tu compra!");
+    if (obtenerCarrito().length === 0) return;
+
+    guardarDatosEntrega();
+
+    window.location.href = "checkout.html";
 });
 
 actualizarContador(obtenerCarrito());
@@ -159,4 +163,24 @@ function mostrarToastCarrito(mensaje = "Producto agregado al carrito") {
     $(document).on("click", "#cerrarToast", function () {
         $("#toastCarrito").toast("hide");
     });
+}
+
+function guardarDatosEntrega() {
+    const seleccionado = document.querySelector(
+        'input[name="metodo-envio"]:checked'
+    );
+
+    if (!seleccionado) return false;
+
+    const datosEntrega = {
+        metodo: seleccionado.dataset.metodo,
+        costo: Number(seleccionado.value)
+    };
+
+    localStorage.setItem(
+        "datosEntrega",
+        JSON.stringify(datosEntrega)
+    );
+
+    return true;
 }

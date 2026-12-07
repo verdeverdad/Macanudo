@@ -655,3 +655,15 @@ h1 {
 .switch-button .switch-button__checkbox:checked+.switch-button__label:before {
   transform: translateX(2rem);
 }
+
+#confirmacion-pedido .card {
+  color: #343a40;
+}
+
+#confirmacion-pedido .card-header {
+  color: #343a40;
+}
+
+#confirmacion-pedido .card-body {
+  color: #343a40;
+}

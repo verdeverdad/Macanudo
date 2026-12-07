@@ -109,8 +109,7 @@ function actualizarContador(carrito) {
 
   contador.textContent = cantidadTotal;
 }
-guardarCarrito(carrito);
-actualizarContador(carrito);
+
 actualizarContador(obtenerCarrito());
 
 
