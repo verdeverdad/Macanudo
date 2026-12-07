@@ -74,10 +74,11 @@
                             <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
                             <path fill-rule="evenodd"
                                 d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1z" />
-                        </svg></a></li>
+                        </svg>
+                        <span class="sr-only">Mi Perfil</span></a></li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="blog.html" aria-label="Mi carrito">
+                    <a class="nav-link" href="mi_carrito.html" aria-label="Mi carrito">
                         <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor"
                             viewBox="0 0 16 16" class="bi bi-cart2" aria-hidden="true">
                             <path
@@ -93,96 +94,117 @@
     </nav>
     <!--  NAVBAR --- NAVBAR ---- NAVBAR ----NAVBAR --- NAVBAR ---- NAVBAR----->
 
+    <main class="container py-5">
+
+        <section class="login-container mx-auto">
+
+            <div class="text-center mb-4">
+                <h1>Iniciar sesión</h1>
+                <p>Ingresá a tu cuenta de Macanudo</p>
+            </div>
+
+            <form id="form-login">
+
+                <div class="form-group mb-3">
+                    <label for="email-login">Correo electrónico</label>
+                    <input type="email" class="form-control" id="email-login" name="email" autocomplete="email"
+                        placeholder="Ingresá tu correo electrónico" required>
+                </div>
+
+                <div class="form-group mb-2">
+                    <label for="password-login">Contraseña</label>
+                    <input type="password" class="form-control" id="password-login" name="password"
+                        autocomplete="current-password" placeholder="Ingresá tu contraseña" required>
+                </div>
+
+                <div class="text-right mb-4">
+                    <a href="recuperar-contrasena.html">
+                        ¿Olvidaste tu contraseña?
+                    </a>
+                </div>
+
+                <button type="submit" class="btn btn-dark btn-block" id="btn-login">
+                    Iniciar sesión
+                </button>
+
+            </form>
+
+            <div class="text-center mt-4">
+                <p>
+                    ¿Todavía no tenés cuenta?
+                    <a href="registro.html">Registrate</a>
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
 
     <div class="container">
         <h1 class="text-center" style="color: #e1e1e1; ">MI PERFIL</h1><br>
     </div>
 
-    <div class="container px-4">
+    <div class="container py-5">
 
-        <div class="row">
+        <section class="perfil-container mx-auto">
 
-            <div class="col-sm-3"></div>
+            <!-- DATOS DEL USUARIO -->
 
-            <div class="col-sm-6 card">
-                <img src="img/fot.png" class="card-img-top" style="max-width:350px ; align-self: center;">
-                <div class="card-title text-center">
-                    <h3>Verde Verdad</h3><br>
-                </div>
-                <div class="card-body">
-                    <br>
-                    <h6 class="mr-5"><a class="link" data-toggle="modal" data-target="#exampleModal"
-                            style="color: #1e1e1e;">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" fill="currentColor"
-                                class="bi bi-person-circle mr-5" viewBox="0 0 16 16">
-                                <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
-                                <path fill-rule="evenodd"
-                                    d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1z" />
-                            </svg> Mis datos <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22"
-                                fill="currentColor" class="bi bi-arrow-right-circle ml-3" viewBox="0 0 16 16">
-                                <path fill-rule="evenodd"
-                                    d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8zm15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5H4.5z" />
-                            </svg></a>
-                    </h6>
-                    <hr>
-                    <br><br>
-                    <h6 class="mr-5">
-                        <a class="" data-toggle="modal" data-target="#exampleModal1" style="color: #1e1e1e;"><svg
-                                xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor"
-                                class="bi bi-geo-alt-fill mr-5" viewBox="0 0 16 16">
-                                <path
-                                    d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" />
-                            </svg></a> <a class="" data-toggle="modal" data-target="#exampleModal1"
-                            style="color: #1e1e1e;"> Direcciones <svg xmlns="http://www.w3.org/2000/svg" width="22"
-                                height="22" fill="currentColor" class="bi bi-arrow-right-circle ml-3"
-                                viewBox="0 0 16 16">
-                                <path fill-rule="evenodd"
-                                    d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8zm15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5H4.5z" />
-                            </svg>
-                    </h6></a>
-                    <hr>
-                    <br><br>
-                    <h6 class="mr-5"> <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor"
-                            class="bi bi-bag-heart-fill mr-5" viewBox="0 0 16 16">
-                            <path
-                                d="M11.5 4v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5ZM8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1Zm0 6.993c1.664-1.711 5.825 1.283 0 5.132-5.825-3.85-1.664-6.843 0-5.132Z" />
-                        </svg>Mis compras <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22"
-                            fill="currentColor" class="bi bi-arrow-right-circle ml-3" viewBox="0 0 16 16">
-                            <path fill-rule="evenodd"
-                                d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8zm15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5H4.5z" />
-                        </svg></h6>
-                    <hr>
-                    <br><br>
-                    <h6 class="mr-5"> <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor"
-                            class="bi bi-shield-lock mr-5" viewBox="0 0 16 16">
-                            <path
-                                d="M5.338 1.59a61.44 61.44 0 0 0-2.837.856.481.481 0 0 0-.328.39c-.554 4.157.726 7.19 2.253 9.188a10.725 10.725 0 0 0 2.287 2.233c.346.244.652.42.893.533.12.057.218.095.293.118a.55.55 0 0 0 .101.025.615.615 0 0 0 .1-.025c.076-.023.174-.061.294-.118.24-.113.547-.29.893-.533a10.726 10.726 0 0 0 2.287-2.233c1.527-1.997 2.807-5.031 2.253-9.188a.48.48 0 0 0-.328-.39c-.651-.213-1.75-.56-2.837-.855C9.552 1.29 8.531 1.067 8 1.067c-.53 0-1.552.223-2.662.524zM5.072.56C6.157.265 7.31 0 8 0s1.843.265 2.928.56c1.11.3 2.229.655 2.887.87a1.54 1.54 0 0 1 1.044 1.262c.596 4.477-.787 7.795-2.465 9.99a11.775 11.775 0 0 1-2.517 2.453 7.159 7.159 0 0 1-1.048.625c-.28.132-.581.24-.829.24s-.548-.108-.829-.24a7.158 7.158 0 0 1-1.048-.625 11.777 11.777 0 0 1-2.517-2.453C1.928 10.487.545 7.169 1.141 2.692A1.54 1.54 0 0 1 2.185 1.43 62.456 62.456 0 0 1 5.072.56z" />
-                            <path
-                                d="M9.5 6.5a1.5 1.5 0 0 1-1 1.415l.385 1.99a.5.5 0 0 1-.491.595h-.788a.5.5 0 0 1-.49-.595l.384-1.99a1.5 1.5 0 1 1 2-1.415z" />
-                        </svg>Seguridad <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22"
-                            fill="currentColor" class="bi bi-arrow-right-circle ml-3" viewBox="0 0 16 16">
-                            <path fill-rule="evenodd"
-                                d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8zm15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5H4.5z" />
-                        </svg></h6>
-                    <hr> <br><br>
-                    <h6 class="mr-5"> <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor"
-                            class="bi bi-file-earmark-lock2 mr-5" viewBox="0 0 16 16">
-                            <path
-                                d="M10 7v1.076c.54.166 1 .597 1 1.224v2.4c0 .816-.781 1.3-1.5 1.3h-3c-.719 0-1.5-.484-1.5-1.3V9.3c0-.627.46-1.058 1-1.224V7a2 2 0 1 1 4 0zM7 7v1h2V7a1 1 0 0 0-2 0z" />
-                            <path
-                                d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2zM9.5 3A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h5.5v2z" />
-                        </svg>Privacidad <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22"
-                            fill="currentColor" class="bi bi-arrow-right-circle ml-3" viewBox="0 0 16 16">
-                            <path fill-rule="evenodd"
-                                d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8zm15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5H4.5z" />
-                        </svg></h6>
-                    <hr>
-                </div>
+            <div class="perfil-header text-center mb-5">
+
+                <img src="img/fot.png" class="perfil-foto rounded-circle" alt="Foto de perfil de Verde Verdad">
+
+                <h2 id="perfil-nombre">Verde Verdad</h2>
+
+                <p id="perfil-email">correo@ejemplo.com</p>
+
+                <p id="perfil-telefono">099 123 456</p>
+
             </div>
-            <div class="col-sm-3"></div>
-        </div>
-        <hr>
+
+            <!-- ACCESOS DEL PERFIL -->
+
+            <nav class="perfil-menu" aria-label="Opciones de mi perfil">
+
+                <a href="mis-direcciones.html" class="perfil-opcion">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor"
+                        viewBox="0 0 16 16" aria-hidden="true">
+                        <path
+                            d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" />
+                    </svg>
+
+                    <span>Mis direcciones</span>
+
+                    <span class="ml-auto" aria-hidden="true">→</span>
+
+                </a>
+
+                <hr>
+
+                <a data-toggle="modal" data-target="#exampleModal" class="perfil-opcion">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor"
+                        viewBox="0 0 16 16" aria-hidden="true">
+                        <path
+                            d="M11.5 4v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5ZM8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1Z" />
+                    </svg>
+
+                    <span>Mis compras</span>
+
+                    <span class="ml-auto" aria-hidden="true">→</span>
+
+                </a>
+
+                <hr>
+
+            </nav>
+
+        </section>
+
     </div>
+
 
 
     <!-- MODAL MIS DATOS----MODAL MIS DATOS----MODAL MIS DATOS----MODAL MIS DATOS------>

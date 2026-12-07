@@ -665,3 +665,56 @@ h1 {
 #confirmacion-pedido .card-body {
   color: #343a40;
 }
+
+.login-container {
+  max-width: 450px;
+  padding: 35px;
+  background-color: #fff;
+  color: #343a40;
+  border-radius: 5px;
+}
+
+.login-container h1,
+.perfil-header h2 {
+  font-size: 1.8rem;
+  color: var(--negro);
+  background-color: #fff;
+}
+
+.perfil-container {
+  max-width: 600px;
+  padding: 30px;
+  background-color: #fff;
+  color: #343a40;
+  border-radius: 5px;
+}
+
+.perfil-foto {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.perfil-header p {
+  margin-bottom: 5px;
+}
+
+.perfil-opcion {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 5px;
+  color: #343a40;
+  text-decoration: none;
+}
+
+.perfil-opcion:hover {
+  color: #000;
+  text-decoration: none;
+}
+
+.perfil-opcion:focus-visible {
+  outline: 3px solid #343a40;
+  outline-offset: 3px;
+}
