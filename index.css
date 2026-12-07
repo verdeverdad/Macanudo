@@ -44,7 +44,7 @@ h2 {
   -webkit-backdrop-filter: blur(4px);
   backdrop-filter: blur(4px);
   /*desenfoque*/
-  opacity: 86%;
+  opacity: 95%;
   text-align: justify;
 
 }
@@ -52,7 +52,7 @@ h2 {
 .nav-link {
   margin-left: 10px;
   margin-right: 30px;
-  color: #b6b6b6;
+  color: var(--blanco);
 }
 
 .navbar-logo {
@@ -68,11 +68,15 @@ h2 {
 
 }
 
+.active {
+  color: var(--lila) !important;
+}
+
 footer,
 footer svg {
   color: var(--blanco);
   opacity: 90%;
-  line-height: 12px;
+  line-height: 14px;
 }
 
 .container1 {
@@ -85,12 +89,6 @@ footer svg {
   display: block;
 }
 
-.productos {
-  margin-top: 40px;
-  margin-right: 50px;
-  margin-left: 50px;
-  color: (var(--gris));
-}
 
 .spanletras {
   font-size: larger;

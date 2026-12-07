@@ -113,3 +113,24 @@ function actualizarContador(carrito) {
 actualizarContador(obtenerCarrito());
 
 
+$(function () {
+  // Ruta actual (ej: "/quienes-somos.html" o "/el-club.html")
+  var currentPath = window.location.pathname;
+
+  // Por si estás en la raíz "/" o index.html
+  if (currentPath === "" || currentPath === "/") {
+    currentPath = "/";
+  }
+
+  $("#navbar .nav-link").each(function () {
+    var linkPath = $(this).attr("href");
+
+    // Limpia posibles barras finales para evitar falsos negativos
+    var cleanCurrent = currentPath.replace(/\/+$/, "") || "/";
+    var cleanLink = (linkPath || "").replace(/\/+$/, "") || "/";
+
+    if (cleanCurrent === cleanLink) {
+      $(this).style.color("#F4A261");
+    }
+  });
+});
