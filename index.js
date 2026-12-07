@@ -113,3 +113,4 @@ guardarCarrito(carrito);
 actualizarContador(carrito);
 actualizarContador(obtenerCarrito());
 
+

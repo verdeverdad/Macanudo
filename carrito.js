@@ -149,3 +149,14 @@ document.querySelector("#btn-confirmar").addEventListener("click", function () {
 });
 
 actualizarContador(obtenerCarrito());
+
+function mostrarToastCarrito(mensaje = "Producto agregado al carrito") {
+    const textoEl = document.getElementById("toastCarritoTexto");
+    if (!textoEl || typeof window.jQuery === "undefined") return;
+
+    textoEl.textContent = mensaje;
+    $("#toastCarrito").toast("show");
+    $(document).on("click", "#cerrarToast", function () {
+        $("#toastCarrito").toast("hide");
+    });
+}

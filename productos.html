@@ -18,8 +18,8 @@
   <!--<link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">-->
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
     integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-  <script src="carrito.js"></script>
   <script src="index.js"></script>
+  <script src="carrito.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
@@ -110,8 +110,9 @@
               aria-label="Comprar">Comprar</button>
 
             <button type="button" class="btn1 btn-carrito bg-premium shadown" data-product-action="add"
-              aria-label="Agregar al carrito"><svg xmlns=" http://www.w3.org/2000/svg" width="20" height="20"
-                fill="currentColor" class="bi bi-cart2" viewBox="0 0 16 16">
+              aria-label="Agregar al carrito" onclick="mostrarToastCarrito('El Roque agregado al carrito')"><svg
+                xmlns=" http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-cart2"
+                viewBox="0 0 16 16">
                 <path
                   d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5zM3.14 5l1.25 5h8.22l1.25-5H3.14zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0z" />
               </svg>
@@ -147,8 +148,9 @@
               aria-label="Comprar">Comprar</button>
 
             <button type="button" class="btn1 btn-carrito bg-siempre shadown" data-product-action="add"
-              aria-label="Agregar al carrito"><svg xmlns=" http://www.w3.org/2000/svg" width="20" height="20"
-                fill="currentColor" class="bi bi-cart2" viewBox="0 0 16 16">
+              aria-label="Agregar al carrito" onclick="mostrarToastCarrito('CHIFLADO agregado al carrito')"><svg
+                xmlns=" http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-cart2"
+                viewBox="0 0 16 16">
                 <path
                   d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5zM3.14 5l1.25 5h8.22l1.25-5H3.14zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0z" />
               </svg>
@@ -187,8 +189,9 @@
               aria-label="Comprar">Comprar</button>
 
             <button type="button" class="btn1 btn-carrito bg-siempre shadown" data-product-action="add"
-              aria-label="Agregar al carrito"><svg xmlns=" http://www.w3.org/2000/svg" width="20" height="20"
-                fill="currentColor" class="bi bi-cart2" viewBox="0 0 16 16">
+              aria-label="Agregar al carrito" onclick="mostrarToastCarrito('CAMONBERT agregado al carrito')"><svg
+                xmlns=" http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-cart2"
+                viewBox="0 0 16 16">
                 <path
                   d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5zM3.14 5l1.25 5h8.22l1.25-5H3.14zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0z" />
               </svg>
@@ -219,8 +222,9 @@
               aria-label="Comprar">Comprar</button>
 
             <button type="button" class="btn1 btn-carrito bg-premium shadown" data-product-action="add"
-              aria-label="Agregar al carrito"><svg xmlns=" http://www.w3.org/2000/svg" width="20" height="20"
-                fill="currentColor" class="bi bi-cart2" viewBox="0 0 16 16">
+              aria-label="Agregar al carrito" onclick="mostrarToastCarrito('MACARELLA agregado al carrito')"><svg
+                xmlns=" http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-cart2"
+                viewBox="0 0 16 16">
                 <path
                   d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5zM3.14 5l1.25 5h8.22l1.25-5H3.14zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0z" />
               </svg>
@@ -259,8 +263,9 @@
               aria-label="Comprar">Comprar</button>
 
             <button type="button" class="btn1 btn-carrito bg-premium shadown" data-product-action="add"
-              aria-label="Agregar al carrito"><svg xmlns=" http://www.w3.org/2000/svg" width="20" height="20"
-                fill="currentColor" class="bi bi-cart2" viewBox="0 0 16 16">
+              aria-label="Agregar al carrito" onclick="mostrarToastCarrito('CAMON BERT agregado al carrito')"><svg
+                xmlns=" http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-cart2"
+                viewBox="0 0 16 16">
                 <path
                   d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5zM3.14 5l1.25 5h8.22l1.25-5H3.14zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0z" />
               </svg>
@@ -291,11 +296,12 @@
               </svg><span class="sr-only">Agregar a favoritos</span></a>
 
             <button type="button" class="btn1 btn-comprar bg-siempre shadown" data-product-action="buy"
-              aria-label="Comprar">Comprar</button>
+              aria-label="Comprar" onclick="alert('Producto agregado al carrito')">Comprar</button>
 
             <button type="button" class="btn1 btn-carrito bg-siempre shadown" data-product-action="add"
-              aria-label="Agregar al carrito"><svg xmlns=" http://www.w3.org/2000/svg" width="20" height="20"
-                fill="currentColor" class="bi bi-cart2" viewBox="0 0 16 16">
+              aria-label="Agregar al carrito" onclick="mostrarToastCarrito('ORÉGANO agregado al carrito')"><svg
+                xmlns=" http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-cart2"
+                viewBox="0 0 16 16">
                 <path
                   d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5zM3.14 5l1.25 5h8.22l1.25-5H3.14zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0z" />
               </svg>
@@ -332,8 +338,10 @@
               aria-label="Comprar">Comprar</button>
 
             <button type="button" class="btn1 btn-carrito bg-siempre shadown" data-product-action="add"
-              aria-label="Agregar al carrito"><svg xmlns=" http://www.w3.org/2000/svg" width="20" height="20"
-                fill="currentColor" class="bi bi-cart2" viewBox="0 0 16 16">
+              aria-label="Agregar al carrito"
+              onclick="mostrarToastCarrito('SÉSAMO Y AJO NEGRO agregado al carrito')"><svg
+                xmlns=" http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-cart2"
+                viewBox="0 0 16 16">
                 <path
                   d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5zM3.14 5l1.25 5h8.22l1.25-5H3.14zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0z" />
               </svg>
@@ -368,8 +376,9 @@
               aria-label="Comprar">Comprar</button>
 
             <button type="button" class="btn1 btn-carrito bg-siempre shadown" data-product-action="add"
-              aria-label="Agregar al carrito"><svg xmlns=" http://www.w3.org/2000/svg" width="20" height="20"
-                fill="currentColor" class="bi bi-cart2" viewBox="0 0 16 16">
+              aria-label="Agregar al carrito" onclick="mostrarToastCarrito('QUARK UNTABLE agregado al carrito')"><svg
+                xmlns=" http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-cart2"
+                viewBox="0 0 16 16">
                 <path
                   d="M0 2.5A.5.5 0 0 1 .5 2H2a.5.5 0 0 1 .485.379L2.89 4H14.5a.5.5 0 0 1 .485.621l-1.5 6A.5.5 0 0 1 13 11H4a.5.5 0 0 1-.485-.379L1.61 3H.5a.5.5 0 0 1-.5-.5zM3.14 5l1.25 5h8.22l1.25-5H3.14zM5 13a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm9-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0z" />
               </svg>
@@ -720,6 +729,18 @@
     </div>
   </div>
 
+  <div style="position: fixed; top: 30px; right: 30px; z-index: 1055;">
+    <div id="toastCarrito" class="toast bg-success text-white border-0" role="status" aria-live="polite"
+      aria-atomic="true" data-delay="1500">
+      <div class="d-flex align-items-center p-2">
+        <div id="toastCarritoTexto" class="toast-body py-1 px-2"></div>
+        <a href="mi_carrito.html" class="btn btn-sm btn-outline-light mx-2">Ver carrito</a>
+        <button id="cerrarToast" type="button" class="close text-white mr-1" data-dismiss="toast" aria-label="Cerrar">
+          <span aria-hidden="true">×</span>
+        </button>
+      </div>
+    </div>
+  </div>
 
   <!--  FOOTER --- FOOTER ---- FOOTER ----FOOTER --- FOOTER ---- FOOTER----->
   <div class="container">
