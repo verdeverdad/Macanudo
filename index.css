@@ -718,3 +718,45 @@ h1 {
   outline: 3px solid #343a40;
   outline-offset: 3px;
 }
+
+.registro-dialog {
+  width: min(90vw, 480px);
+  max-height: 90vh;
+  padding: 1.5rem;
+  border: 0;
+  border-radius: 5px;
+  color: #343a40;
+}
+
+.registro-dialog::backdrop {
+  background: rgb(0 0 0 / 65%);
+}
+
+.registro-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.registro-dialog-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.registro-dialog-close {
+  padding: 0 0.4rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.registro-login-link {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #0056b3;
+  text-decoration: underline;
+}
